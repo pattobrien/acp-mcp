@@ -45,7 +45,7 @@ hono 4.13.27
   Copyright (c) 2022 - present, Yusuke Wada and Hono contributors. The published npm package contains no NOTICE file.
   License text: licenses/Hono-Node-Server-MIT.txt
 
-zod 4.6.5
+zod 4.6.7
   License: MIT
   Source: https://github.com/colinhacks/zod
   Copyright (c) 2025 Colin McDonnell. The published npm package contains no NOTICE file.

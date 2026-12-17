@@ -158,7 +158,7 @@ test("runtime dependency license inventory matches the complete npm lock graph",
     "@modelcontextprotocol/core 2.5.0",
     "@modelcontextprotocol/node 2.1.2",
     "hono 4.13.27",
-    "zod 4.6.5",
+    "zod 4.6.7",
   ]) {
     if (!notices.includes(expected)) {
       throw new Error(`Generated notices omitted '${expected}'`);
